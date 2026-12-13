@@ -54,6 +54,7 @@ My leetcode solutions in java
 | [0844-backspace-string-compare](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
