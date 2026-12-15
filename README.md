@@ -18,6 +18,7 @@ My leetcode solutions in java
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
@@ -83,6 +84,7 @@ My leetcode solutions in java
 | [1202-smallest-string-with-swaps](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -131,6 +133,7 @@ My leetcode solutions in java
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3665-twisted-mirror-path-count/) | Medium |
 ## Math
@@ -218,6 +221,7 @@ My leetcode solutions in java
 | [1202-smallest-string-with-swaps](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
