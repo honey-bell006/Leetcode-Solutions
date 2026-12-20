@@ -22,6 +22,7 @@ My leetcode solutions in java
 | [1992-find-all-groups-of-farmland](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -256,6 +257,7 @@ My leetcode solutions in java
 | [0682-baseball-game](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Queue
@@ -265,6 +267,7 @@ My leetcode solutions in java
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Monotonic Queue
 | Problem Name | Difficulty |
