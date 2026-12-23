@@ -65,6 +65,7 @@ My leetcode solutions in java
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
@@ -130,6 +131,7 @@ My leetcode solutions in java
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
@@ -197,6 +199,7 @@ My leetcode solutions in java
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
