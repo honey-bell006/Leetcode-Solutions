@@ -44,6 +44,7 @@ My leetcode solutions in java
 | [3934-smallest-unique-subarray](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -302,6 +303,7 @@ My leetcode solutions in java
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2256-minimum-average-difference](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/honey-bell006/Leetcode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
